@@ -11,10 +11,12 @@ By competing in this challenge, you will have learned all you need to begin prog
 # Prerequisites
 
 This challenge uses this project, which is based on the  Entech standard code base: https://github.com/entech281/EntechRomi2022
+
 You MUST Read/Watch  these important references
-Mike's youtube tutorial
-wpilib: [basic programming](https://docs.wpilib.org/en/stable/docs/software/basic-programming/index.html)
-wpilib: [command-based programming](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
+
+* Mike's youtube tutorial
+* wpilib: [basic programming](https://docs.wpilib.org/en/stable/docs/software/basic-programming/index.html)
+* wpilib: [command-based programming](https://docs.wpilib.org/en/stable/docs/software/commandbased/index.html)
 
 # Rules
 You must start with the code in the https://github.com/entech281/EntechRomi2022 branch
