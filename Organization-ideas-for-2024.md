@@ -13,7 +13,7 @@
 3. run the 2023 arm with smartmotion rather than simple position
 4. learn how to use pathweaver (boltbot or swervebot) to do some moves. does it work on a romi?
 5. build and test a simple 1 axis spark + limit switches linear axis for learning and testing position control code
-6. custom shuffleboard widget for position control and solenoid base class, that allows live tuning. that would have saved 16 hours and counting this year
+6. custom shuffleboard widget for position control and solenoid base class, that allows live tuning in test mode. that would have saved 16 hours and counting this year. The sparkmax client is bad.
 
 
 
