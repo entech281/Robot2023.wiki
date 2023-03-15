@@ -1,5 +1,8 @@
 # Programming team ideas for 2024
 
+## Approach ideas
+* write failing tests to guide students
+
 ## software ideas
 1. RobotContainer -- combines robot state and robot context: has access to all subysstems
 2. subsystem as command factory? or, command factories per subsystem? somehow devide up huge commandfactory or driveCommandFactory
