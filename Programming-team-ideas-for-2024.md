@@ -1,4 +1,4 @@
-# Organization ideas for 2024
+# Programming team ideas for 2024
 
 ## software ideas
 1. RobotContainer -- combines robot state and robot context: has access to all subysstems
