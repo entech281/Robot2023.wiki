@@ -6,9 +6,10 @@
 3. base position control subsystem, base solendoid subsystem [ base classes to save shared functionality will work bettter ]
 4. nice class to support easier shuffleboard layouts
 
-## project ideas
+## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
 2. build/test a swerve drive base
+3. run the 2023 arm with smartmotion rather than simple position
 
 
 
