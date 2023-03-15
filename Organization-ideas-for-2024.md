@@ -10,6 +10,8 @@
 1. re-build the current code, but as minimal/cool as possible
 2. build/test a swerve drive base
 3. run the 2023 arm with smartmotion rather than simple position
+4. learn how to use pathweaver (boltbot or swervebot) to do some moves. does it work on a romi?
+5. build and test a simple 1 axis spark + limit switches linear axis for learning and testing position control code
 
 
 
