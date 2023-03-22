@@ -9,6 +9,9 @@
 3. base position control subsystem, base solendoid subsystem [ base classes to save shared functionality will work bettter ]
 4. nice class to support easier shuffleboard layouts
 5. new class: FieldCalculations or just Field? We have a lot of field dimensions spread across targetnode and AprilTagLocation maybe putting them in one place would be better
+6. photon vision : what's needed to get a stable tag result?
+7. add odometry for mechanum or tank drive
+8. try using a space mouse and/or encoder wheel for drive control. space mouse would be uber cool for swerve!
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
