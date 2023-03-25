@@ -2,6 +2,7 @@
 
 ## Approach ideas
 * write failing tests to guide students
+* Have students present using github for effective learning and agility at a district qualifier 
 
 ## equipment ideas
 Carry on luggage with batteryz inverter, pit rig 
