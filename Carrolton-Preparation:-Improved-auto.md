@@ -6,7 +6,7 @@ end goal: 2 pieces scored, one picked up ready to score
   * Vision -based alignment
   * Use current on elbow  combined with angle to detect successful deployment
   * use arm and middle-post for positive side-to-side alignment
-  * Can photon vision run a color detector pipeline?
+  * Can photon vision guided pickup of a colored object
 
 ## Measuring/Testing ( 4 practices-- 8 hr )
 Our auto routine will consist of several components, including moves, picking up parts, etc.  
@@ -16,37 +16,37 @@ If we skip this step, we will risk investing a lot of time in a routine that can
 
 We want to test these quickly. Many of the tests below can be completed using teleop and careful driving, or with commands we already have.
 
+ 1. Test photo vision colored object pipelines
+      * Can we get them to work?
+      * How accurate?
+
  1. test repeatability and speed of encoder-based drive forward drive from a known position
       * i will bring big chart paper so we can measure repeatability
       * what is the accuracy range?
       * how much effect does driving over the cable channel have? ( i'll bring something with similar dims)
       * characterize repeatability vs speed
 
- 2. test repeatability of sideways driving to a target straight to a location
+ 1. test repeatability of sideways driving to a target straight to a location
       * with/without vision
       * chart paper to measure repeatability
       * characterize repeatability vs speed
 
- 2. test repeatability of position after gryro turns
+ 1. test repeatability of position after gryro turns
       * when we do two in a row, to position X and then back to original, how much has our position changed?
       * what is the repeatability of the gripper after a single turn ?
 
- 2. Test photo vision colored object pipelines
-      * Can we get them to work?
-      * How accurate?
-
- 2. test picking a cone and a cube up from the floor
+ 1. test picking a cone and a cube up from the floor
       * how repeatable is it?
       * what deceleration and approach speed is needed to be successful?
 
- 2. test using the arm and middle scoring location to align to upper scoring location
+ 1. test using the arm and middle scoring location to align to upper scoring location
       * does it work? 
       * how fast can we go and still have it safe for the robot?
  
- 2. test measuring current on arm
+ 1. test measuring current on arm
       * can we detect when the cone hits the post?
 
- 2. can we read the apriltag long enough and accurately enough to grab a game piece?
+ 1. can we read the apriltag long enough and accurately enough to grab a game piece?
       * how long till we lose vision of the tag?
       * can we get more accuracy if we accept a lower framerate? ( more pixels )
 
