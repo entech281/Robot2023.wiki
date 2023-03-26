@@ -1,10 +1,8 @@
 # Upping our game in Auto!
 
-## Overall Approach: 
- 1. grab another piece
- 2. score it
- 2. grab a third piece
- 3. move as close as possible to scoring
+## Overall Approach
+We will begin with our current auto, and begin adding pieces.
+end goal: 2 pieces scored, one picked up ready to score
 
 ## Preparatory Tests and prep
  1. test repeatability and speed of encoder-based drive forrard drive from a known position
@@ -14,7 +12,7 @@
       * how much effect does driving over the cable channel have? ( i'll bring something with similar dims)
       * characterize repeatability vs speed
  2. test repeatability of sideways driving to a target location
-      * using vision and NOT using vision
+      * with/withou vision
       * chart paper to measure repeatability
       * characterize repeatability vs speed
 
