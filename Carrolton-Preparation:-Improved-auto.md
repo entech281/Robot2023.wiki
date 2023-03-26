@@ -7,7 +7,7 @@ end goal: 2 pieces scored, one picked up ready to score
   * Use current on elbow  combined with angle to detect successful deployment
   * use arm and middle-post for positive side-to-side alignment
 
-## Measuring/Testing ( 2 practices-- 4 hr )
+## Measuring/Testing ( 3 practices-- 6 hr )
 Our auto routine will consist of several components, including moves, picking up parts, etc.  
 Before we start coding, we want to understand the repeatability and timing of the individual pieces. 
 
