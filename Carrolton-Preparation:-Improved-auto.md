@@ -8,7 +8,7 @@ end goal: 2 pieces scored, one picked up ready to score
   * use arm and middle-post for positive side-to-side alignment
   * Can photon vision run a color detector pipeline?
 
-## Measuring/Testing ( 3 practices-- 6 hr )
+## Measuring/Testing ( 4 practices-- 8 hr )
 Our auto routine will consist of several components, including moves, picking up parts, etc.  
 Before we start coding, we want to understand the repeatability and timing of the individual pieces. 
 
@@ -31,6 +31,9 @@ We want to test these quickly. Many of the tests below can be completed using te
       * when we do two in a row, to position X and then back to original, how much has our position changed?
       * what is the repeatability of the gripper after a single turn ?
 
+ 2. Test photo vision colored object pipelines
+      * Can we get them to work?
+      * How accurate?
 
  2. test picking a cone and a cube up from the floor
       * how repeatable is it?
