@@ -1,6 +1,10 @@
-## Overall Approach
-We will begin with our current auto, and begin adding pieces.
-end goal: 2 pieces scored, one picked up ready to score
+## Audacious Goal: 3 piece auto! ( 2 cones, 1 cube high in a link )
+
+## Approach
+Step 1: Prototyping/measuring,   (2-3 practices 3/27- 3/30 )
+Step 2: select strategy and identify components ( 1 practice)
+Step 3: develop and test individual components  ( weekend of 4/1 - 4/2 )
+Step 4: integrate and test ( 4-3 - 4/4 )
 
 ## Alignment and Navigating ideas
   * Vision -based alignment
@@ -8,7 +12,7 @@ end goal: 2 pieces scored, one picked up ready to score
   * use arm and middle-post for positive side-to-side alignment
   * Can photon vision guided pickup of a colored object
 
-## Measuring/Testing ( 4 practices-- 8 hr )
+## Prototyping/Testing ( 2 or 3  practices-- 8 hr )
 Our auto routine will consist of several components, including moves, picking up parts, etc.  
 Before we start coding, we want to understand the repeatability and timing of the individual pieces. 
 
