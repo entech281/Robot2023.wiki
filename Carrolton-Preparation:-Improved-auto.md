@@ -6,6 +6,7 @@ end goal: 2 pieces scored, one picked up ready to score
   * Vision -based alignment
   * Use current on elbow  combined with angle to detect successful deployment
   * use arm and middle-post for positive side-to-side alignment
+  * Can photon vision run a color detector pipeline?
 
 ## Measuring/Testing ( 3 practices-- 6 hr )
 Our auto routine will consist of several components, including moves, picking up parts, etc.  
