@@ -6,7 +6,9 @@ end goal: 2 pieces scored, one picked up ready to score
 
 ## Measuring/Testing ( 2 practices-- 4 hr )
 Our auto routine will consist of several components, including moves, picking up parts, etc.  
-Before we start coding, we want to understand the repeatability and timingof the individual pieces
+Before we start coding, we want to understand the repeatability and timing of the individual pieces. 
+
+If we skip this step, we will risk investing a lot of time in a routine that can't be made reliable enough.
 
  1. test repeatability and speed of encoder-based drive forrard drive from a known position
       * i will bring big chart paper so we can measure repeatability
