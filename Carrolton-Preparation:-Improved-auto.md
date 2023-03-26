@@ -4,11 +4,10 @@
 We will begin with our current auto, and begin adding pieces.
 end goal: 2 pieces scored, one picked up ready to score
 
-## Measuring/Testing
+## Measuring/Testing ( 2 practices-- 4 hr )
 Our auto routine will consist of several components, including moves, picking up parts, etc.  
 Before we start coding, we want to understand the repeatability and timingof the individual pieces
 
-## Preparatory Tests and prep
  1. test repeatability and speed of encoder-based drive forrard drive from a known position
       * i will bring big chart paper so we can measure repeatability
       * how fast can we do it? 
@@ -27,4 +26,11 @@ Before we start coding, we want to understand the repeatability and timingof the
  2. test using the arm and middle scoring location to align to upper scoring location
       * does it work? 
       * how fast can we go and still have it safe for the robot?
+
+ 2. Tune speed of current deploy
+     * currently takes 5 seconds, and is 1005 reliable. how fast can we get it without losing reliability?
+
+## Decide strategy -- cone or cube first?
+
+## Start coding!
 
