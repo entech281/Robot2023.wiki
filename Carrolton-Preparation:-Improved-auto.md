@@ -16,7 +16,7 @@ If we skip this step, we will risk investing a lot of time in a routine that can
 
 We want to test these quickly. Many of the tests below can be completed using teleop and careful driving, or with commands we already have.
 
- 1. Test photo vision colored object pipelines
+ 1. Test photovision colored object pipelines
       * Can we get them to work?
       * How accurate?
 
