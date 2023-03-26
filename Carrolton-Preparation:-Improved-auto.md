@@ -13,21 +13,23 @@ Before we start coding, we want to understand the repeatability and timing of th
 
 If we skip this step, we will risk investing a lot of time in a routine that can't be made reliable enough.
 
- 1. test repeatability and speed of encoder-based drive forrard drive from a known position
+We want to test these quickly. Many of the tests below can be completed using teleop and careful driving, or with commands we already have.
+
+ 1. test repeatability and speed of encoder-based drive forward drive from a known position
       * i will bring big chart paper so we can measure repeatability
-      * how fast can we do it? 
       * what is the accuracy range?
       * how much effect does driving over the cable channel have? ( i'll bring something with similar dims)
       * characterize repeatability vs speed
 
  2. test repeatability of sideways driving to a target straight to a location
-      * with/withou vision
+      * with/without vision
       * chart paper to measure repeatability
       * characterize repeatability vs speed
 
  2. test repeatability of position after gryro turns
       * when we do two in a row, to position X and then back to original, how much has our position changed?
       * what is the repeatability of the gripper after a single turn ?
+
 
  2. test picking a cone and a cube up from the floor
       * how repeatable is it?
