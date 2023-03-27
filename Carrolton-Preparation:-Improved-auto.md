@@ -1,10 +1,10 @@
 ## Audacious Goal: 3 piece auto! ( 2 cones, 1 cube high in a link )
 
 ## Approach
-Step 1: Prototyping/measuring,   (2-3 practices 3/27- 3/30 )
-Step 2: select strategy and identify components ( 1 practice)
-Step 3: develop and test individual components  ( weekend of 4/1 - 4/2 )
-Step 4: integrate and test ( 4-3 - 4/4 )
+ * Step 1: Prototyping/measuring,   (2-3 practices 3/27- 3/30 )
+ * Step 2: select strategy and identify components ( 1 practice)
+ * Step 3: develop and test individual components  ( weekend of 4/1 - 4/2 )
+ * Step 4: integrate and test ( 4-3 - 4/4 )
 
 ## Alignment and Navigating ideas
   * Vision -based alignment
