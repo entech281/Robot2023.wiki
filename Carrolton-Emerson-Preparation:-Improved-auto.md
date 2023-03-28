@@ -24,7 +24,7 @@ We want to test these quickly. Many of the tests below can be completed using te
       * Can we get them to work?
       * How accurate?
 
-1. Basi timing testing
+1. Basic timing testing
       * How long (seconds) does it take to move from start to  the game pieces on the field ( seconds ).   
       * if it takes 3 seconds to deploy a cone, how much time do we need for 3 pieces?
 
