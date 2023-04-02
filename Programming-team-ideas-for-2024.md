@@ -17,6 +17,12 @@ Carry on luggage with batteryz inverter, pit rig
 7. add odometry for mechanum or tank drive
 8. try using a space mouse and/or encoder wheel for drive control. space mouse would be uber cool for swerve!
 9. base command should have a timeout, so we can easily provide maxiumum time for anything
+10. MUST HAVE a well tuned gyro turn that's not intertwined with hold yaw
+11. still have not found the right pattern for drive and filters and stuff. 
+   * filters inside drive are good
+   * methods enabling and disabling ones are hard to manage
+   * maybe push and restore filter state object?
+
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
