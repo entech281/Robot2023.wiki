@@ -16,6 +16,7 @@ Carry on luggage with batteryz inverter, pit rig
 6. photon vision : what's needed to get a stable tag result?
 7. add odometry for mechanum or tank drive
 8. try using a space mouse and/or encoder wheel for drive control. space mouse would be uber cool for swerve!
+9. base command should have a timeout, so we can easily provide maxiumum time for anything
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
