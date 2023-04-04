@@ -25,6 +25,8 @@ Carry on luggage with batteryz inverter, pit rig
 12. sync up tab stops and git newline settings. 
    * set up git to squash windows line endings
    * choose autoformatter for vscode, so that we can fix tabs, wrong imports, and also re-order public to private autoamtically
+13. machker rules to prevent common coding errors
+14. findbugs in the pipeline
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
