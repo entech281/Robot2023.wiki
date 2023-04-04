@@ -22,7 +22,7 @@ Carry on luggage with batteryz inverter, pit rig
    * filters inside drive are good
    * methods enabling and disabling ones are hard to manage
    * maybe push and restore filter state object?
-
+12. sync up tab stops and git newline settings
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
