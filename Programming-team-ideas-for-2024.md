@@ -22,7 +22,9 @@ Carry on luggage with batteryz inverter, pit rig
    * filters inside drive are good
    * methods enabling and disabling ones are hard to manage
    * maybe push and restore filter state object?
-12. sync up tab stops and git newline settings
+12. sync up tab stops and git newline settings. 
+   * set up git to squash windows line endings
+   * choose autoformatter for vscode, so that we can fix tabs, wrong imports, and also re-order public to private autoamtically
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
