@@ -1,5 +1,10 @@
 # Programming team ideas for 2024
 
+## Offseeason ideas
+* build a swerve drive
+* use Beelink 5095 or similar with two cameras, accurately measure robot pose
+* challenge: successfully move really fast between two targets, alining to a distance away from them
+
 ## Approach ideas
 * write failing tests to guide students
 * Have students present using github for effective learning and agility at a district qualifier 
