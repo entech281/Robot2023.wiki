@@ -6,6 +6,8 @@
 
 ## equipment ideas
 Carry on luggage with batteryz inverter, pit rig 
+ * walton robotics: sds swerve, with falcons. built-in wpilib odometry/pose estimator
+ * b-link mini-pc n5095 for vision https://www.amazon.com/Beelink-4-Cores-Processor-Computers-Ethernet/dp/B0B3DX3DGZ/ref=asc_df_B0B3DX3DGZ/?tag=hyprod-20&linkCode=df0&hvadid=598250021259&hvpos=&hvnetw=g&hvrand=6579675370762191880&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010831&hvtargid=pla-1687170165486&th=1
 
 ## software ideas
 1. RobotContainer -- combines robot state and robot context: has access to all subysstems
@@ -27,6 +29,10 @@ Carry on luggage with batteryz inverter, pit rig
    * choose autoformatter for vscode, so that we can fix tabs, wrong imports, and also re-order public to private autoamtically
 13. machker rules to prevent common coding errors
 14. findbugs in the pipeline
+15. how do you put a photonvision camera feed onto shuffleboard programmatically without starting another stream?
+16. walton robotics uses two cameras with MULTITAG_PNP pose estimator
+17. walton robotics uses SDS
+18. command coding pattern/base command/unit test that prevents any mistakes of code that run code at construction vs initialize
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
