@@ -39,6 +39,7 @@ Carry on luggage with batteryz inverter, pit rig
 16. walton robotics uses two cameras with MULTITAG_PNP pose estimator
 17. walton robotics uses SDS
 18. command coding pattern/base command/unit test that prevents any mistakes of code that run code at construction vs initialize
+19. dont run 10 step auto. start with step 5, then gradually add steps as they are proven.
 
 ## project/offseason ideas
 1. re-build the current code, but as minimal/cool as possible
