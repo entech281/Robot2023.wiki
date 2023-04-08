@@ -8,6 +8,8 @@
 ## Approach ideas
 * write failing tests to guide students
 * Have students present using github for effective learning and agility at a district qualifier 
+* we have access to GA first field in Gwinett!  get access to to it so we can measure/inspect it
+    * this year, tipping force and angles of the charge station would have been key
 
 ## equipment ideas
 Carry on luggage with batteryz inverter, pit rig 
