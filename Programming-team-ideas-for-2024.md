@@ -1,4 +1,4 @@
-## Offseeason ideas
+## Offseason ideas
 * build a swerve drive
 * use Beelink 5095 or similar with two cameras, accurately measure robot pose
 * challenge: successfully move really fast between two targets, alining to a distance away from them
