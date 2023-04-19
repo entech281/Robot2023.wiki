@@ -4,6 +4,7 @@
 * build a swerve drive
 * use Beelink 5095 or similar with two cameras, accurately measure robot pose
 * challenge: successfully move really fast between two targets, alining to a distance away from them
+* review code from top teams. What tricks do they use? what libraries do they have that we can use? 
 
 ## Approach ideas
 * write failing tests to guide students
