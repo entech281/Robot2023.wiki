@@ -17,7 +17,8 @@ Carry on luggage with batteryz inverter, pit rig
  * walton robotics: sds swerve, with falcons. built-in wpilib odometry/pose estimator
  * b-link mini-pc n5095 for vision https://www.amazon.com/Beelink-4-Cores-Processor-Computers-Ethernet/dp/B0B3DX3DGZ/ref=asc_df_B0B3DX3DGZ/?tag=hyprod-20&linkCode=df0&hvadid=598250021259&hvpos=&hvnetw=g&hvrand=6579675370762191880&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010831&hvtargid=pla-1687170165486&th=1
 * Robot lifting straps, long to avoid bending with weight of robot
-
+* Driver station should be good enough to have dev tools
+* Battery powered usb switch for tehmthered firlds
 ## software ideas
 1. RobotContainer -- combines robot state and robot context: has access to all subysstems
 2. subsystem as command factory? or, command factories per subsystem? somehow devide up huge commandfactory or driveCommandFactory
