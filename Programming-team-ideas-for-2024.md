@@ -46,6 +46,7 @@ Carry on luggage with batteryz inverter, pit rig
 19. dont run 10 step auto. start with step 5, then gradually add steps as they are proven. this shows 'relaible but constantly improving' to other teams vs 'says they do x but fail a lot'
 
 ## project/offseason ideas
+1. Robot and team member trading cards for team members 
 1. re-build the current code, but as minimal/cool as possible
 2. build/test a swerve drive base
 3. run the 2023 arm with smartmotion rather than simple position
